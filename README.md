@@ -6,7 +6,7 @@ Based on [this video](https://www.youtube.com/watch?v=IAEysH-6VvM).
 
 ## What's tested
 
-- **Creating tensors**: CPU � GPU vs creating directly on GPU
+- **Creating tensors**: CPU to GPU vs creating directly on GPU
 - **Runtime constants**: Dynamic tensor creation vs `register_buffer`
 - **Masking**: Different masking approaches (indexing vs vectorized ops)
 - **DataLoader**: `pin_memory` and `non_blocking` flags
